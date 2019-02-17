@@ -7,4 +7,4 @@
 [Parseint metodo](https://www.tutorialspoint.com/java/number_parseint.htm)
 
 ## Ver si java esta instalado
-[System getPropety](https://docs.oracle.com/javase/8/docs/api/java/lang/System.html#getProperties--)
+[System getProperty](https://docs.oracle.com/javase/8/docs/api/java/lang/System.html#getProperties--)
