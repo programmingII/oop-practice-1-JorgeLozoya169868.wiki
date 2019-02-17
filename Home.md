@@ -5,3 +5,6 @@
 [Binarios](https://docs.oracle.com/javase/7/docs/api/java/lang/Integer.html#parseInt(java.lang.String,%20int))
 [Binarios metodo](https://www.tutorialspoint.com/java/lang/integer_tobinarystring.htm)
 [Parseint metodo](https://www.tutorialspoint.com/java/number_parseint.htm)
+
+## Ver si java esta instalado
+[System getPropety](https://docs.oracle.com/javase/8/docs/api/java/lang/System.html#getProperties--)
