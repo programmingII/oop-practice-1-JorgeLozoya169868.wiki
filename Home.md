@@ -8,3 +8,6 @@
 
 ## Ver si java esta instalado
 [System getProperty](https://docs.oracle.com/javase/8/docs/api/java/lang/System.html#getProperties--)
+
+## is-a == herencia
+## has-a == composición
