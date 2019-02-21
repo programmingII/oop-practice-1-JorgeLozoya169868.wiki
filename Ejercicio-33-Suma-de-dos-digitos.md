@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/programmingII/oop-practice-1-JorgeLozoya169868/master/Ejercicio33-Suma_entre_los_digitos_de_un_numero/Ejercicio33%20Java.png)
