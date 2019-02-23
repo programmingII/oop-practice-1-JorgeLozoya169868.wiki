@@ -11,3 +11,8 @@
 
 ## is-a == herencia
 ## has-a == composición
+
+# Java Math
+* tan
+* ^2 
+[Link a Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html)
