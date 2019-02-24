@@ -24,3 +24,10 @@ The String class represents character strings. All string literals in Java progr
 * Usada para el ejercicio 37, metodo charAt() y metodo lenght.
 * charAt(int index) Returns the char value at the specified index.
 * length() Returns the length of this string.
+
+# java.lang.Character Problema 38
+* inDigit
+* inLetter
+* inSpaceChar
+
+[Link a API Character](https://docs.oracle.com/javase/8/docs/api/java/lang/Character.html#isLetter-char-)
