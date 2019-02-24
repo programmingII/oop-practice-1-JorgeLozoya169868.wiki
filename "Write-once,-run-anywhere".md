@@ -15,4 +15,12 @@
 # Java Math
 * tan
 * ^2 
+
+
 [Link a Java Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html)
+
+# java.util.String
+The String class represents character strings. All string literals in Java programs, such as "abc", are implemented as instances of this class. [Link a API String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html#charAt-int-)
+* Usada para el ejercicio 37, metodo charAt() y metodo lenght.
+* charAt(int index) Returns the char value at the specified index.
+* length() Returns the length of this string.
