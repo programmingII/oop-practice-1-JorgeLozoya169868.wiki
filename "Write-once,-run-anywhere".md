@@ -31,3 +31,6 @@ The String class represents character strings. All string literals in Java progr
 * inSpaceChar
 
 [Link a API Character](https://docs.oracle.com/javase/8/docs/api/java/lang/Character.html#isLetter-char-)
+
+# Problema 40 Charset
+[Link a API Charset](https://docs.oracle.com/javase/8/docs/api/java/nio/charset/Charset.html#availableCharsets--)
